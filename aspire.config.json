@@ -1,0 +1,13 @@
+{
+  "appHost": {
+    "path": "apphost.mts",
+    "language": "typescript/nodejs"
+  },
+  "sdk": {
+    "version": "13.4.2"
+  },
+  "channel": "stable",
+  "packages": {
+    "Aspire.Hosting.JavaScript": "13.4.2"
+  }
+}

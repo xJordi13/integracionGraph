@@ -1,0 +1,26 @@
+{
+  "name": "nexo-mail-workspace",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "aspire:start": "aspire run",
+    "aspire:build": "tsc -p tsconfig.apphost.json",
+    "api:build": "npm --prefix api run build",
+    "frontend:build": "npm --prefix frontend run build",
+    "build": "npm run aspire:build && npm run api:build && npm run frontend:build",
+    "db:migrate": "npm --prefix api run db:migrate",
+    "dev": "npm run aspire:start",
+    "install:all": "npm install && npm --prefix api install && npm --prefix frontend install"
+  },
+  "dependencies": {
+    "vscode-jsonrpc": "^8.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.22.4",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  }
+}

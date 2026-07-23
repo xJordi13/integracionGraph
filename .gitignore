@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+.aspire/logs
+.aspire/integrations
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
