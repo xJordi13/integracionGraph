@@ -1,0 +1,25 @@
+{
+  "name": "nexo-mail-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "dev": "tsx scripts/migrate.ts && tsx watch src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^5.1.0",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.10.1",
+    "@types/pg": "^8.15.6",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
